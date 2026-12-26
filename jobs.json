@@ -1,0 +1,906 @@
+{
+  "version": "1.0",
+  "jobs": [
+    {
+      "id": "abes_graphics-designer-1_placement-drive",
+      "jobTitle": "ABES : Graphics Designer : 1",
+      "candidacyType": "Placement Drive",
+      "department": "Graphics",
+      "location": "New Delhi",
+      "workplaceType": "Onsite",
+      "status": "Open",
+      "experienceLevel": "0-1 Year",
+      "aboutTheRole": "We are seeking a highly creative and detail-oriented Graphics Designer with a strong command of Adobe Creative Suite-specifically Adobe Photoshop, Adobe Illustrator and Adobe After Effects. The ideal candidate will be responsible for designing engaging visual content across digital, print, and multimedia platforms. You will collaborate closely with our marketing, product, and creative teams to bring concepts to life through impactful designs, motion graphics, and video edits.",
+      "responsibilities": {
+        "Graphic Design": [
+          "Create visually compelling graphics, illustrations, banners, and layouts for digital and print media using Adobe Illustrator.",
+          "Design marketing assets such as social media creatives, ads, brochures, presentations, and infographics using Adobe Photoshop."
+        ],
+        "Video & Motion Graphics": [
+          "Edit and produce high-quality video content for campaigns, ads, and brand storytelling using Adobe Premiere Pro.",
+          "Design and animate engaging motion graphics, intros, and transitions using Adobe After Effects."
+        ],
+        "Brand Consistency": [
+          "Ensure all creative output aligns with brand guidelines and delivers a consistent visual identity."
+        ],
+        "Collaboration": [
+          "Work closely with marketing, product, and content teams to conceptualize campaigns and deliver impactful visuals.",
+          "Provide creative input and ideas during brainstorming and planning sessions."
+        ]
+      },
+      "requirements": [
+        "Proven experience as a Graphics Designer, Multimedia Designer, or similar role.",
+        "Solid understanding of typography, color theory, composition, and visual hierarchy.",
+        "Experience in creating motion graphics, video editing, and visual storytelling.",
+        "Ability to manage multiple projects, meet deadlines, and work in a fast-paced environment.",
+        "Strong portfolio showcasing expertise in both static and motion design."
+      ],
+      "preferredQualifications": [
+        "Bachelor's degree in Graphic Design, Multimedia Arts, Visual Communication, or related field.",
+        "Experience in creative strategy, branding, or digital marketing."
+      ],
+      "softSkills": [
+        "Creativity and innovation with a keen eye for detail.",
+        "Strong communication and collaboration skills.",
+        "Proactive problem-solving ability.",
+        "Adaptability to evolving design trends and technology."
+      ],
+      "compensationAndGrowth": [
+        "Competitive salary based on experience.",
+        "Opportunity to work on diverse projects across digital, video, and brand design.",
+        "A collaborative and creative environment with growth opportunities."
+      ],
+      "applicationDetails": {
+        "contactEmail": "hr@binaire.app",
+        "timeLimit": {
+          "start": 1798455600000,
+          "unit": "milliseconds",
+          "durationInMinutes": 60
+        },
+        "steps": [
+          {
+            "type": "form",
+            "url": "https://docs.google.com/forms/d/e/1FAIpQLSfCKVHQSvW3Lnr3rmecVrZSOvymtWzLYbP8PTFjgKUtWRrhoA/viewform?embedded=true"
+          },
+          {
+            "type": "form",
+            "url": "https://docs.google.com/forms/d/e/1FAIpQLSf67SeEaE0XZwerEb8UOFHZY8HzZVP5oeUJpFeAojXDVJtr9g/viewform?embedded=true"
+          },
+          {
+            "type": "pdf",
+            "title": "Graphics Designer Assessment",
+            "driveUrl": "https://binaire.app/public-assessments/graphics-designer/graphics_designer_assessment.pdf",
+            "proctored": true
+          }
+        ],
+        "requiredSubmissions": [
+          "CV",
+          "Portfolio",
+          "LinkedIn profile",
+          "Contact details",
+          "Past work, research papers, patents, or publications with links and references"
+        ]
+      }
+    },
+    {
+      "id": "abes_motion-graphics-designer-1_placement-drive",
+      "candidacyType": "Placement Drive",
+      "jobTitle": "ABES : Motion Graphics Designer : 1",
+      "department": "Graphics",
+      "location": "New Delhi",
+      "workplaceType": "Onsite",
+      "status": "Open",
+      "experienceLevel": "0-1 Year",
+      "aboutTheRole": "We are seeking a highly creative and detail-oriented Motion Graphics Designer with strong expertise in Adobe After Effects and Adobe Illustrator. The ideal candidate will excel in crafting engaging animations, visual effects, and motion graphics that bring ideas to life across digital platforms. A strong foundation in 2D animation is required, while 3D animation skills using tools like Blender will be considered a valuable plus. You will work closely with the creative, marketing, and product teams to develop visually stunning motion graphics, animated assets, and dynamic content that elevate brand storytelling and user engagement.",
+      "responsibilities": {
+        "Motion Design & Animation": [
+          "Create high-quality motion graphics, animations, and visual effects for videos, ads, and product demos.",
+          "Use Adobe After Effects, Photoshop and Illustrator to design and animate 2D assets, icons, typography, and illustrations.",
+          "Animate storyboards, explainer videos, title sequences, intros/outros, and transitions."
+        ],
+        "3D Animation (Plus)": [
+          "Develop 3D motion graphics, models, and environments using Blender.",
+          "Integrate 2D and 3D elements into polished final compositions."
+        ],
+        "Collaboration & Execution": [
+          "Work with designers, video editors, and creative leads to bring concepts to life.",
+          "Ensure visual consistency and alignment with brand guidelines.",
+          "Stay updated on industry trends and motion design techniques."
+        ],
+        "Optimization & Delivery": [
+          "Prepare and export animation assets for different platforms (web, social media, broadcast).",
+          "Optimize files for performance without compromising quality."
+        ]
+      },
+      "requirements": [
+        "Proven experience as a Motion Graphics Designer, Animator, or Multimedia Designer.",
+        "Advanced knowledge of Adobe After Effects, Adobe Photoshop and Adobe Illustrator.",
+        "Strong portfolio showcasing 2D animation, typography animation, and motion design work.",
+        "Solid understanding of animation principles (timing, easing, squash & stretch, anticipation, etc.).",
+        "Ability to handle multiple projects and meet deadlines in a fast-paced environment."
+      ],
+      "preferredQualifications": [
+        "Familiarity with Adobe Premiere Pro and Photoshop for supporting workflows.",
+        "Experience in compositing, visual effects, or particle systems."
+      ],
+      "softSkills": [
+        "Strong creativity with a keen eye for detail.",
+        "Excellent communication and teamwork abilities.",
+        "Adaptability to various styles, from minimalistic animations to cinematic sequences.",
+        "Passion for visual storytelling and continuous learning."
+      ],
+      "compensationAndGrowth": [
+        "Competitive salary based on experience and portfolio quality.",
+        "Opportunity to work on diverse projects across games, digital ads, social media, and product design.",
+        "Career growth into Senior Motion Designer, Animation Lead, or Art Director roles."
+      ],
+      "applicationDetails": {
+        "contactEmail": "hr@binaire.app",
+        "timeLimit": {
+          "start": 1798455600000,
+          "unit": "milliseconds",
+          "durationInMinutes": 90
+        },
+        "steps": [
+          {
+            "type": "form",
+            "url": "https://docs.google.com/forms/d/e/1FAIpQLSfCKVHQSvW3Lnr3rmecVrZSOvymtWzLYbP8PTFjgKUtWRrhoA/viewform?embedded=true"
+          },
+          {
+            "type": "form",
+            "url": "https://docs.google.com/forms/d/e/1FAIpQLSf67SeEaE0XZwerEb8UOFHZY8HzZVP5oeUJpFeAojXDVJtr9g/viewform?embedded=true"
+          },
+          {
+            "type": "pdf",
+            "title": "Motion Graphics Designer Assessment",
+            "driveUrl": "https://binaire.app/public-assessments/motion-graphics-designer/motion-graphics-assessment.pdf",
+            "proctored": true
+          }
+        ],
+        "requiredSubmissions": [
+          "CV",
+          "Portfolio",
+          "LinkedIn profile",
+          "Contact details",
+          "Past work, research papers, patents, or publications with links and references"
+        ]
+      }
+    },
+    {
+      "id": "abes_social-media-publisher_1_placement-drive",
+      "candidacyType": "Placement Drive",
+      "jobTitle": "ABES : Social Media Publisher : 1",
+      "department": "Marketing",
+      "location": "New Delhi",
+      "workplaceType": "Onsite",
+      "status": "Open",
+      "experienceLevel": "0-1 Year",
+      "aboutTheRole": "We are seeking a dynamic and results-driven Digital Marketing Executive with experience in Meta (Facebook & Instagram) advertising, a background in digital advertising, and a strong understanding of social media content and design workflows. The ideal candidate will have a sizable personal following on social platforms, demonstrating hands-on knowledge of building and nurturing engaged communities. This role requires the ability to manage multiple brand accounts simultaneously, create performance-driven ad campaigns, and collaborate with design and marketing teams to deliver compelling, on-brand content.",
+      "responsibilities": {
+        "Advertising & Campaign Management": [
+          "Plan, execute, publish and optimize paid ad campaigns across Meta Ads Manager (Facebook & Instagram).",
+          "Monitor ad performance, track KPIs (CTR, CPC, ROAS, impressions, engagement), and deliver actionable insights.",
+          "Conduct A/B testing for creatives, targeting, and ad placements to maximize ROI."
+        ],
+        "Account & Community Management": [
+          "Manage executive social media accounts with professionalism, consistency, and discretion.",
+          "Oversee multiple project accounts, ensuring tailored strategies for each.",
+          "Engage with audiences, respond to queries, and foster meaningful interactions."
+        ],
+        "Content & Design Collaboration": [
+          "Copywrite content for social media and general body text like articles, find relevant groups, tags, influencers and create relevant posts.",
+          "Coordinate with designers and copywriters to create engaging posts, stories, and ad creatives.",
+          "Maintain a consistent brand identity across all social platforms."
+        ],
+        "Analytics & Reporting": [
+          "Prepare weekly and monthly performance reports with data-driven recommendations.",
+          "Stay updated on algorithm changes, social media trends, and competitor strategies."
+        ]
+      },
+      "requirements": [
+        "Proven experience as a Social Media Executive, Digital Marketing Specialist, or similar role.",
+        "In-depth expertise in Meta advertising (Facebook Business Manager, Ads Manager).",
+        "Experience in Google Ads, Reddit, X/Twitter, LinkedIn, YouTube and other relevant social medias' ad networks",
+        "Experience in In-Store ad networks - Microsoft Store, App Store & Play Store",
+        "Strong personal presence on social media with a sizable follower base.",
+        "Basic proficiency in Adobe Photoshop and Illustrator for content adjustments.",
+        "Strong understanding of social media analytics, KPIs, and campaign optimization.",
+        "Ability to manage multiple accounts and projects simultaneously."
+      ],
+      "preferredQualifications": [
+        "Experience with additional platforms (LinkedIn, Twitter/X, YouTube, TikTok) and their ad managers.",
+        "Familiarity with scheduling/management tools (Hootsuite, Buffer, Sprout Social, Later).",
+        "Knowledge of SEO principles and how they tie into social media strategy."
+      ],
+      "softSkills": [
+        "Strong creativity and storytelling ability.",
+        "Excellent communication and interpersonal skills.",
+        "Highly organized, with strong multitasking abilities.",
+        "Data-driven mindset with problem-solving capabilities.",
+        "Ability to adapt quickly to fast-changing trends and algorithms."
+      ],
+      "compensationAndGrowth": [
+        "Competitive salary based on experience.",
+        "Performance-based incentives tied to ad ROI and engagement growth.",
+        "Opportunity to work on high-visibility accounts and executive-level branding.",
+        "Career progression into Social Media Manager, Digital Marketing Strategist, or Brand Lead roles."
+      ],
+      "applicationDetails": {
+        "contactEmail": "hr@binaire.app",
+        "timeLimit": {
+          "start": 1798455600000,
+          "unit": "milliseconds",
+          "durationInMinutes": 45
+        },
+        "steps": [
+          {
+            "type": "form",
+            "url": "https://docs.google.com/forms/d/e/1FAIpQLSfCKVHQSvW3Lnr3rmecVrZSOvymtWzLYbP8PTFjgKUtWRrhoA/viewform?embedded=true"
+          },
+          {
+            "type": "form",
+            "url": "https://docs.google.com/forms/d/e/1FAIpQLSf67SeEaE0XZwerEb8UOFHZY8HzZVP5oeUJpFeAojXDVJtr9g/viewform?embedded=true"
+          },
+          {
+            "type": "pdf",
+            "title": "Social Media Publisher Assessment",
+            "driveUrl": "https://binaire.app/public-assessments/social-media-publisher/SM_interview_assessments.pdf",
+            "proctored": true
+          }
+        ],
+        "requiredSubmissions": [
+          "CV",
+          "Portfolio",
+          "LinkedIn profile",
+          "Contact details",
+          "Past work, research papers, patents, or publications with links and references"
+        ]
+      }
+    },
+    {
+      "id": "abes_ui-ux-designer-1_placement-drive",
+      "jobTitle": "ABES : UI/UX Designer : 1",
+      "candidacyType": "Placement Drive",
+      "department": "Graphics",
+      "location": "New Delhi",
+      "workplaceType": "Onsite",
+      "status": "Open",
+      "experienceLevel": "0-1 Year",
+      "aboutTheRole": "We are looking for a creative and detail-oriented UI/UX Designer to design intuitive, visually appealing, and user-friendly digital experiences. The ideal candidate should have a strong understanding of user-centred design principles, visual design, wireframing, prototyping, and responsive interfaces across web, desktop, and mobile platforms. You will collaborate with developers, product managers, and other stakeholders to transform ideas and business requirements into engaging digital products.",
+      "responsibilities": {
+        "Design cognitive user experiences": [
+          "Design intuitive and visually appealing user interfaces for websites, web applications, desktop software, and mobile applications.",
+          "Conduct user research, analyse user behaviour, and identify opportunities to improve user experience.",
+          "Create wireframes, user flows, mockups, interactive prototypes, and high-fidelity designs.",
+          "Develop and maintain design systems, UI component libraries, typography standards, and colour palettes.",
+          "Design responsive interfaces for different screen sizes and devices.",
+          "Collaborate with developers to ensure accurate implementation of designs.",
+          "Conduct usability testing and incorporate feedback to improve product usability.",
+          "Work closely with product and marketing teams to maintain consistent branding and design language.",
+          "Stay updated with the latest UI/UX trends, design tools, accessibility standards, and emerging technologies.",
+          "Iterate on designs based on user feedback, product requirements, and business objectives."
+        ]
+      },
+      "requirements": [
+        "Proficiency in Figma and familiarity with tools such as Adobe Photoshop, Illustrator, or similar design software.",
+        "Strong understanding of UI design principles, UX research, information architecture, and interaction design.",
+        "Experience creating wireframes, prototypes, user journeys, and design systems.",
+        "Knowledge of responsive design, usability principles, and accessibility guidelines.",
+        "Strong visual design skills, including typography, colour theory, spacing, and layout.",
+        "Ability to communicate design decisions and collaborate effectively with cross-functional teams.",
+        "A portfolio demonstrating design projects, problem-solving abilities, and design thinking."
+      ],
+      "preferredQualifications": [
+        "Basic knowledge of HTML, CSS, and JavaScript.",
+        "Experience designing SaaS products, dashboards, AI-powered applications, or productivity tools.",
+        "Familiarity with design handoff, developer collaboration, and usability testing tools.",
+        "Understanding of micro-interactions, animations, and interactive prototypes."
+      ],
+      "softSkills": [
+        "Strong problem-solving and debugging skills.",
+        "Excellent communication and teamwork abilities.",
+        "Ability to work independently and manage full project lifecycles.",
+        "Attention to detail with a passion for delivering polished user experiences."
+      ],
+      "compensationAndGrowth": [
+        "Competitive salary based on skills and experience.",
+        "Opportunity to work on end-to-end design projects.",
+        "Growth into roles such as Graphics Lead, Project Manager, Design Manager or Senior UI/UX Designer."
+      ],
+      "applicationDetails": {
+        "contactEmail": "hr@binaire.app",
+        "timeLimit": {
+          "start": 1798455600000,
+          "unit": "milliseconds",
+          "durationInMinutes": 90
+        },
+        "steps": [
+          {
+            "type": "form",
+            "url": "https://docs.google.com/forms/d/e/1FAIpQLSfCKVHQSvW3Lnr3rmecVrZSOvymtWzLYbP8PTFjgKUtWRrhoA/viewform?embedded=true"
+          },
+          {
+            "type": "form",
+            "url": "https://docs.google.com/forms/d/e/1FAIpQLSf67SeEaE0XZwerEb8UOFHZY8HzZVP5oeUJpFeAojXDVJtr9g/viewform?embedded=true"
+          },
+          {
+            "type": "pdf",
+            "title": "UI/UX Designer Assessment",
+            "driveUrl": "https://binaire.app/public-assessments/ui-ux-designer/UI_UX_designer_assessment.pdf",
+            "proctored": true
+          }
+        ],
+        "requiredSubmissions": [
+          "CV",
+          "Portfolio",
+          "LinkedIn profile",
+          "Contact details",
+          "Past work, research papers, patents, or publications with links and references"
+        ]
+      }
+    },
+    {
+      "id": "abes_digital-content-writer-1_placement-drive",
+      "jobTitle": "ABES : Digital Content Writer : 1",
+      "candidacyType": "Placement Drive",
+      "department": "Marketing",
+      "location": "New Delhi",
+      "workplaceType": "Onsite",
+      "status": "Open",
+      "experienceLevel": "0-1 Year",
+      "aboutTheRole": "We are seeking a Technical Content Writer with exceptional English writing skills and a solid technical background to join our team. The ideal candidate is someone who can quickly grasp complex technical concepts-such as cloud computing, AI/ML, APIs, cybersecurity, or enterprise software and translate them into clear, engaging, and accessible content for diverse audiences. You will be responsible for producing technical blogs, research articles, whitepapers, case studies, product documentation, and thought-leadership pieces that establish authority and resonate with both technical experts and non-technical stakeholders.",
+      "responsibilities": {
+        "Content Development": [
+          "Write high-quality blogs, articles, product documentation, research articles, whitepapers, and case studies tailored to a tech-savvy audience.",
+          "Break down complex technical topics into content that can also be understood by business leaders, clients, or general readers.",
+          "Produce compelling marketing copy for websites, product pages, landing pages, and newsletters."
+        ],
+        "Research & Insights": [
+          "Collaborate with product managers, engineers, and subject matter experts to deeply understand technical products and services.",
+          "Research industry trends, emerging technologies, and competitor content to ensure relevance and thought leadership."
+        ],
+        "SEO & Optimization": [
+          "Optimize content for search engines while maintaining technical accuracy and readability.",
+          "Structure content for better user experience, including clear headings, diagrams, and visuals.",
+          "Edit HTML pages with updated keywords, phrases, descriptions and titles."
+        ],
+        "Documentation & Guides": [
+          "Create user manuals, knowledge base articles, FAQs, and technical documentation for software products.",
+          "Ensure accuracy, clarity, and consistency across all product-related content."
+        ]
+      },
+      "requirements": [
+        "Proven experience as a Technical Technical Content Writer, Technical Writer, or Content Specialist in IT, SaaS, or related industries.",
+        "Strong proficiency in written and spoken English with the ability to adapt tone and style to different audiences.",
+        "Solid understanding of software development, APIs, cloud platforms, networking, or enterprise technology.",
+        "Ability to quickly learn new tools, frameworks, and technologies.",
+        "Strong portfolio demonstrating published technical and non-technical content."
+      ],
+      "preferredQualifications": [
+        "Bachelor’s degree in Computer Science, Engineering, Information Technology, English, or related field.",
+        "Familiarity with developer documentation, API reference writing, or DevOps/cloud platforms.",
+        "Experience with content management systems (WordPress, HubSpot, or similar).",
+        "Understanding of SEO, keyword research, and digital marketing practices.",
+        "Bonus: Hands-on knowledge of tools like Markdown, Git, or documentation platforms (e.g., ReadTheDocs, Confluence)."
+      ],
+      "softSkills": [
+        "Analytical mindset with strong research ability.",
+        "Excellent collaboration skills with technical and non-technical teams.",
+        "Ability to simplify without oversimplifying—balancing accuracy and readability.",
+        "Curious, adaptable, and proactive in exploring emerging technologies."
+      ],
+      "compensationAndGrowth": [
+        "Competitive salary and performance-based incentives.",
+        "Opportunity to work on cutting-edge technologies (AI, cloud, cybersecurity, SaaS, etc.).",
+        "Career growth into senior roles such as Technical Editor, Content Strategist, or Documentation Lead."
+      ],
+      "applicationDetails": {
+        "contactEmail": "hr@binaire.app",
+        "timeLimit": {
+          "start": 1798455600000,
+          "unit": "milliseconds",
+          "durationInMinutes": 45
+        },
+        "steps": [
+          {
+            "type": "form",
+            "url": "https://docs.google.com/forms/d/e/1FAIpQLSfCKVHQSvW3Lnr3rmecVrZSOvymtWzLYbP8PTFjgKUtWRrhoA/viewform?embedded=true"
+          },
+          {
+            "type": "form",
+            "url": "https://docs.google.com/forms/d/e/1FAIpQLSf67SeEaE0XZwerEb8UOFHZY8HzZVP5oeUJpFeAojXDVJtr9g/viewform?embedded=true"
+          },
+          {
+            "type": "pdf",
+            "title": "Digital Content Writer Assessment",
+            "driveUrl": "https://binaire.app/public-assessments/digital-content-writer/technical-content-writer-assessment.pdf",
+            "proctored": true
+          }
+        ],
+        "requiredSubmissions": [
+          "CV",
+          "Portfolio",
+          "LinkedIn profile",
+          "Contact details",
+          "Past work, research papers, patents, or publications with links and references"
+        ]
+      }
+    },
+    {
+      "id": "abes_qa-tester-1_placement-drive",
+      "jobTitle": "ABES : QA Tester : 1",
+      "candidacyType": "Placement Drive",
+      "department": "Software Testing",
+      "location": "New Delhi",
+      "workplaceType": "Onsite",
+      "status": "Open",
+      "experienceLevel": "0-1 Year",
+      "aboutTheRole": "We are seeking a QA Analyst to evaluate software functionality, analyse requirements, identify defects, and ensure that our applications meet defined quality standards. The ideal candidate will have strong analytical skills, an eye for detail, and a systematic approach to testing. This position focuses on test analysis, test design, manual execution, defect investigation, and quality reporting. The candidate will work closely with software developers, product teams, and automation engineers to ensure that features behave as expected before release.",
+      "responsibilities": {
+        "Test Analysis & Planning": [
+          "Analyse functional specifications, user stories, and acceptance criteria.",
+          "Identify test conditions, edge cases, dependencies, and potential failure scenarios.",
+          "Prepare test plans, test cases, test data, and test execution checklists.",
+          "Define test coverage for new features, bug fixes, and regression scenarios."
+        ],
+        "Manual & Functional Testing": [
+          "Perform functional, regression, integration, exploratory, and usability testing.",
+          "Verify application behaviour across supported operating systems, devices, and configurations.",
+          "Test installation, upgrades, user settings, file handling, licensing, and other relevant workflows.",
+          "Validate expected behaviour under invalid inputs, network interruptions, and error conditions"
+        ],
+        "Defect Reporting & Analysis": [
+          "Identify, reproduce, document, and track software defects.",
+          "Prepare clear defect reports containing reproduction steps, expected results, actual results, and supporting evidence.",
+          "Classify issues by severity and impact.",
+          "Work with developers to verify fixes and investigate recurring problems."
+        ],
+        "Quality Reporting": [
+          "Maintain test execution records and test coverage reports.",
+          "Track defect trends, recurring issues, and release-blocking problems.",
+          "Support release readiness reviews and regression testing.",
+          "Recommend improvements to test processes and product quality."
+        ],
+        "Collaboration": [
+          "Work with software analysts to clarify requirements and acceptance criteria.",
+          "Coordinate with automation testers to identify candidates for automated testing.",
+          "Participate in sprint reviews, requirement walkthroughs, and release discussions.",
+          "Communicate quality risks and unresolved issues to relevant stakeholders."
+        ]
+      },
+      "requirements": [
+        "Understanding of software testing principles and software development life cycles.",
+        "Knowledge of functional, regression, integration, and exploratory testing.",
+        "Ability to analyse requirements and develop comprehensive test cases.",
+        "Experience documenting defects and maintaining test execution records.",
+        "Basic understanding of operating systems, applications, databases, and APIs.",
+        "Familiarity with defect-tracking tools and test management workflows.",
+        "Strong analytical skills and attention to detail."
+      ],
+      "preferredQualifications": [
+        "Bachelor's or master's degree in Computer Science, Engineering, Information Technology, or a related field.",
+        "Experience with Jira, TestRail, Azure DevOps, or similar tools.",
+        "Basic knowledge of SQL, HTTP, JSON, and REST API testing.",
+        "Familiarity with browser developer tools and application logs.",
+        "Experience testing web, desktop, or mobile applications.",
+        "Basic scripting or programming knowledge.",
+        "Understanding of compatibility, performance, accessibility, and usability testing."
+      ],
+      "softSkills": [
+        "Methodical and detail-oriented approach.",
+        "Strong written communication and documentation skills.",
+        "Ability to identify inconsistencies and investigate issues independently.",
+        "Collaborative attitude and willingness to challenge assumptions constructively.",
+        "Commitment to maintaining product quality."
+      ],
+      "compensationAndGrowth": [
+        "Competitive compensation based on skills and experience.",
+        "Opportunity to work on cross-platform software products.",
+        "Exposure to product development, defect analysis, and quality engineering.",
+        "Professional growth into Senior QA Analyst, QA Engineer, Test Automation Engineer, or QA Lead roles."
+      ],
+      "applicationDetails": {
+        "contactEmail": "hr@binaire.app",
+        "timeLimit": {
+          "start": 1798455600000,
+          "unit": "milliseconds",
+          "durationInMinutes": 60
+        },
+        "steps": [
+          {
+            "type": "form",
+            "url": "https://docs.google.com/forms/d/e/1FAIpQLSfCKVHQSvW3Lnr3rmecVrZSOvymtWzLYbP8PTFjgKUtWRrhoA/viewform?embedded=true"
+          },
+          {
+            "type": "form",
+            "url": "https://docs.google.com/forms/d/e/1FAIpQLSfVMWSNN4D3hvnJm1Fg-fO0Udb9MNtUtz-rwoRJojPYcRWiQw/viewform?embedded=true"
+          }
+        ],
+        "requiredSubmissions": [
+          "CV",
+          "Portfolio",
+          "LinkedIn profile",
+          "Contact details",
+          "Past work, research papers, patents, or publications with links and references"
+        ]
+      }
+    },
+    {
+      "id": "abes_react-native-developer-1_placement-drive",
+      "jobTitle": "ABES : React Native Developer",
+      "candidacyType": "Placement Drive",
+      "department": "Software Development",
+      "location": "New Delhi",
+      "workplaceType": "Onsite",
+      "status": "Open",
+      "experienceLevel": "0-1 Year",
+      "aboutTheRole": "We are looking for a highly skilled React Native Developer with the ability to work across the full technology stack. The ideal candidate will be responsible for building high-quality, cross-platform mobile applications while also handling backend development, API design, and database integration. This role requires someone who is equally comfortable with front-end mobile development (React Native, advanced UI/UX implementation) as well as server-side technologies (Node.js, databases, cloud services) to deliver complete, scalable, and efficient solutions.",
+      "responsibilities": {
+        "Mobile App Development": [
+          "Build, maintain, and optimize cross-platform mobile applications using React Native.",
+          "Implement pixel-perfect UIs in close collaboration with designers.",
+          "Ensure smooth performance, responsiveness, and a seamless user experience."
+        ],
+        "Frontend Development (Web & Mobile)": [
+          "Develop reusable components and responsive designs with React.js (when required for web).",
+          "Write clean, modular, and maintainable code in line with modern JavaScript (ES6+) practices."
+        ],
+        "Backend Development": [
+          "Build and maintain RESTful APIs and/or GraphQL APIs using Node.js / Express (or similar frameworks).",
+          "Design scalable database schemas and queries with SQL (PostgreSQL, MySQL) or NoSQL (MongoDB, Firebase, Supabase) databases.",
+          "Handle authentication, authorization, and secure data flow between client and server."
+        ],
+        "Integration & Deployment": [
+          "Connect mobile apps with backend services, third-party APIs, and cloud providers.",
+          "Work with Firebase/Supabase for real-time data, authentication, storage, and serverless functions.",
+          "Deploy, monitor, and maintain apps on App Store, Google Play, and web servers."
+        ],
+        "Collaboration & Workflow": [
+          "Collaborate with designers, product managers, and other developers to deliver features end-to-end.",
+          "Participate in code reviews and maintain best practices for version control (Git).",
+          "Debug, test, and optimize applications for scalability and performance."
+        ]
+      },
+      "requirements": [
+        "Proven experience as a React Native Developer and/or Fullstack JavaScript Developer.",
+        "Strong proficiency in React Native, React.js, Node.js, and JavaScript (ES6+).",
+        "Hands-on experience with backend development (API design, database integration, server-side logic).",
+        "Strong knowledge of UI/UX principles and ability to implement designs with precision.",
+        "Experience with Firebase, Supabase, or similar BaaS platforms.",
+        "Familiarity with app distribution processes (iOS App Store, Google Play)."
+      ],
+      "preferredQualifications": [
+        "Bachelor’s degree in Computer Science, Engineering, or related field (or equivalent experience).",
+        "Experience with TypeScript in React Native and Node.js projects.",
+        "Knowledge of state management libraries (Redux, MobX, Recoil, or Context API).",
+        "Familiarity with CI/CD pipelines for mobile and web deployment.",
+        "Understanding of security best practices for mobile and backend applications.",
+        "Basic understanding of Web Assembly and Emscripten WASM compilation pipeline.",
+        "Knowledge using of third-party libraries like OpenCV.js, Three.js etc.",
+        "Bonus: Experience with cloud platforms (AWS, GCP, or Azure)."
+      ],
+      "softSkills": [
+        "Strong problem-solving and debugging skills.",
+        "Excellent communication and teamwork abilities.",
+        "Ability to work independently and manage full project lifecycles.",
+        "Attention to detail with a passion for delivering polished user experiences."
+      ],
+      "compensationAndGrowth": [
+        "Competitive salary based on skills and experience.",
+        "Opportunity to work on end-to-end mobile and fullstack projects.",
+        "Growth into roles such as Fullstack Lead, Mobile Architect, or Engineering Manager."
+      ],
+      "applicationDetails": {
+        "contactEmail": "hr@binaire.app",
+        "timeLimit": {
+          "start": 1798455600000,
+          "unit": "milliseconds",
+          "durationInMinutes": 120
+        },
+        "steps": [
+          {
+            "type": "form",
+            "url": "https://docs.google.com/forms/d/e/1FAIpQLSfCKVHQSvW3Lnr3rmecVrZSOvymtWzLYbP8PTFjgKUtWRrhoA/viewform?embedded=true"
+          },
+          {
+            "type": "form",
+            "url": "https://docs.google.com/forms/d/e/1FAIpQLSe_Q6MdJYGxlCwOoCGNcHk5wLQ39SiYwsSbc6mQhRdxa1DUpw/viewform?embedded=true"
+          }
+        ],
+        "requiredSubmissions": [
+          "CV",
+          "Portfolio",
+          "LinkedIn profile",
+          "Contact details",
+          "Past work, research papers, patents, or publications with links and references"
+        ]
+      }
+    },
+    {
+      "id": "abes_data-analyst-1_placement-drive",
+      "jobTitle": "ABES : Data Analyst",
+      "candidacyType": "Placement Drive",
+      "department": "Machine Learning",
+      "location": "New Delhi",
+      "workplaceType": "Onsite",
+      "status": "Open",
+      "experienceLevel": "0-1 Year",
+      "aboutTheRole": "We are seeking a Data Analyst to collect, process, analyse, and interpret data to support product development and business decisions. The ideal candidate will have strong SQL and spreadsheet skills, proficiency in Python or equivalent analytical tools, and the ability to translate complex datasets into actionable insights. You will work with product, engineering, marketing, and business teams to understand user behaviour, measure product performance, identify trends, and recommend improvements.",
+      "responsibilities": {
+        "Data Collection & Processing": [
+          "Collect, clean, transform, and validate data from multiple sources.",
+          "Develop repeatable data preparation and analysis workflows.",
+          "Identify missing values, inconsistencies, duplicates, and other data quality issues.",
+          "Maintain clear documentation of datasets, metrics, assumptions, and analytical methods."
+        ],
+        "Data Analysis": [
+          "Analyse product usage, customer behaviour, engagement, retention, conversion, and other relevant metrics.",
+          "Identify patterns, trends, anomalies, and opportunities for improvement.",
+          "Perform exploratory data analysis and investigate business or product questions.",
+          "Support cohort analysis, funnel analysis, segmentation, and comparative studies."
+        ],
+        "Reporting & Visualization": [
+          "Build dashboards, reports, and visualizations to communicate findings.",
+          "Track key performance indicators and establish consistent metric definitions.",
+          "Present analytical findings in a clear and accessible format.",
+          "Automate recurring reports and routine analytical workflows."
+        ],
+        "Product & Business Analytics": [
+          "Collaborate with product teams to evaluate feature adoption and user engagement.",
+          "Support marketing analysis, campaign measurement, and customer acquisition studies.",
+          "Analyse subscription, conversion, retention, and revenue trends where relevant.",
+          "Help design experiments and measure outcomes using appropriate statistical methods."
+        ],
+        "Collaboration & Data Quality": [
+          "Work with engineering teams to understand event tracking, database schemas, and data pipelines.",
+          "Recommend improvements to data collection and instrumentation.",
+          "Ensure responsible handling of sensitive information and compliance with applicable privacy requirements.",
+          "Communicate findings and limitations clearly to stakeholders."
+        ]
+      },
+      "requirements": [
+        "Strong analytical and quantitative reasoning skills.",
+        "Proficiency in SQL for querying and analysing structured data.",
+        "Experience with Excel, Google Sheets, or equivalent analytical tools.",
+        "Understanding with Python and libraries such as Pandas and NumPy.",
+        "Understanding of descriptive statistics, data cleaning, and exploratory analysis.",
+        "Ability to create charts, dashboards, and data-driven reports.",
+        "Knowledge of data quality, validation, and documentation practices.",
+        "Strong written and verbal communication skills.",
+        "Basic understanding of web-scraping using Python"
+      ],
+      "preferredQualifications": [
+        "Bachelor's or master's degree in Data Science, Statistics, Mathematics, Computer Science, Economics, or a related field.",
+        "Experience with Power BI, Tableau, Looker Studio, or similar visualization tools.",
+        "Familiarity with product analytics platforms, event tracking, and web or mobile analytics.",
+        "Understanding of A/B testing, hypothesis testing, confidence intervals, and statistical significance.",
+        "Experience working with large datasets, APIs, or cloud databases.",
+        "Knowledge of data warehouses and ETL/ELT workflows.",
+        "Familiarity with Git and reproducible analytical workflows.",
+        "Experience analysing SaaS, mobile applications, consumer software, or subscription products."
+      ],
+      "softSkills": [
+        "Curiosity and a strong problem-solving mindset.",
+        "Ability to turn ambiguous questions into structured analyses.",
+        "Attention to detail and statistical accuracy.",
+        "Clear communication of insights, limitations, and recommendations.",
+        "Ability to collaborate with technical and non-technical teams."
+      ],
+      "compensationAndGrowth": [
+        "Competitive compensation based on skills and experience.",
+        "Opportunity to influence product and business decisions through data.",
+        "Exposure to product analytics, customer behaviour, and business intelligence.",
+        "Professional growth into Senior Data Analyst, Product Analyst, Business Intelligence Analyst, or Analytics Lead roles."
+      ],
+      "applicationDetails": {
+        "contactEmail": "hr@binaire.app",
+        "timeLimit": {
+          "start": 1798455600000,
+          "unit": "milliseconds",
+          "durationInMinutes": 90
+        },
+        "steps": [
+          {
+            "type": "form",
+            "url": "https://docs.google.com/forms/d/e/1FAIpQLSfCKVHQSvW3Lnr3rmecVrZSOvymtWzLYbP8PTFjgKUtWRrhoA/viewform?embedded=true"
+          },
+          {
+            "type": "form",
+            "url": "https://docs.google.com/forms/d/e/1FAIpQLSfa7yizwIBXT4p_hzieEJkubFjlI8ndbN_Hx6s5Q8sJJyOOJA/viewform?embedded=true"
+          }
+        ],
+        "requiredSubmissions": [
+          "CV",
+          "Portfolio",
+          "LinkedIn profile",
+          "Contact details",
+          "Past work, research papers, patents, or publications with links and references"
+        ]
+      }
+    },
+    {
+      "id": "abes_ml-research-analyst-1_placement-drive",
+      "jobTitle": "ABES : ML Research Analyst",
+      "candidacyType": "Placement Drive",
+      "department": "Machine Learning",
+      "location": "New Delhi",
+      "workplaceType": "Onsite",
+      "status": "Open",
+      "experienceLevel": "0-1 Year",
+      "aboutTheRole": "We are seeking a ML Research Analyst to design, test, train and benchmark models for public distribution across RNNs, CNNs, LLMs and tokenizer architectures.",
+      "responsibilities": {
+        "Build & Train Models": [
+          "Design, implement, and train machine learning models (e.g., supervised, unsupervised, or deep learning).",
+          "Preprocess data, engineer features, and conduct experiments to improve model accuracy."
+        ],
+        "Benchmark & Test": [
+          "Define, run, and maintain benchmarking pipelines to compare model performance (e.g., latency, accuracy, memory).",
+          "Evaluate models on different datasets and quality metrics.",
+          "Create new benchmarks for key use-cases, to measure model behavior under diverse conditions."
+        ],
+        "Deploy & Inference": [
+          "Deploy models to production or test environments for inference.",
+          "Work with multiple inference engines (e.g., ONNX Runtime, TensorRT, TFLite, or similar) to test model compatibility and performance.",
+          "Optimize models for inference (quantization, pruning, batching)."
+        ],
+        "Application Integration": [
+          "Build prototype applications (web or backend) that integrate machine learning models.",
+          "Use web technologies (JavaScript, Node.js, HTML, CSS) to create front-ends or APIs for serving predictions."
+        ],
+        "Reporting & Documentation": [
+          "Create detailed reports on model training results, benchmarking outcomes, and deployment performance.",
+          "Document your experiments, code, and architecture decisions for internal teams and stakeholders."
+        ],
+        "Research & Innovation": [
+          "Explore new techniques, architectures, or inference frameworks.",
+          "Propose and implement improvements to the model lifecycle, such as faster inference, better accuracy, or resource efficiency."
+        ]
+      },
+      "requirements": [
+        "Currently pursuing or recently completed a Bachelor’s or Master’s degree in Computer Science, Data Science, Electrical Engineering, or a related field.",
+        "Strong programming skills in C++ & Python, with experience in ML frameworks (e.g., TensorFlow, PyTorch, scikit-learn).",
+        "Familiarity with web technologies: JavaScript, Node.js, HTML, CSS.",
+        "Understanding of model deployment and inference: knowledge (or willingness to learn) of at least one inference engine/framework (e.g., ONNX, TensorRT, TF-Lite).",
+        "Good problem-solving skills, and ability to run experiments and analyze results.",
+        "Strong written communication skills — ability to write clear reports and document code."
+      ],
+      "preferredQualifications": [
+        "Experience with GPU programming or hardware-aware optimizations.",
+        "Exposure to MLOps or model serving tools (e.g., Docker, Kubernetes, MLflow).",
+        "Knowledge of benchmarking tools and metrics for ML (latency, throughput, memory).",
+        "Prior experience building simple web apps or APIs.",
+        "Familiarity with version control (Git) and collaborative workflows."
+      ],
+      "softSkills": [
+        "Curiosity and a strong problem-solving mindset.",
+        "Ability to turn ambiguous questions into structured analyses.",
+        "Attention to detail and statistical accuracy.",
+        "Clear communication of insights, limitations, and recommendations.",
+        "Ability to collaborate with technical and non-technical teams."
+      ],
+      "compensationAndGrowth": [
+        "Hands-on experience in the entire ML lifecycle: from data to deployment",
+        "Mentorship by senior ML engineers and researchers",
+        "Opportunity to contribute to real products and production-grade systems",
+        "Exposure to inference engine optimization",
+        "A chance to present your findings and build benchmarks that guide future work",
+        "Potential for full-time conversion depending on performance"
+      ],
+      "applicationDetails": {
+        "contactEmail": "hr@binaire.app",
+        "timeLimit": {
+          "start": 1798455600000,
+          "unit": "milliseconds",
+          "durationInMinutes": 90
+        },
+        "steps": [
+          
+          {
+            "type": "form",
+            "url": "https://docs.google.com/forms/d/e/1FAIpQLSfCKVHQSvW3Lnr3rmecVrZSOvymtWzLYbP8PTFjgKUtWRrhoA/viewform?embedded=true"
+          },
+          {
+            "type": "form",
+            "url": "https://docs.google.com/forms/d/e/1FAIpQLSfa7yizwIBXT4p_hzieEJkubFjlI8ndbN_Hx6s5Q8sJJyOOJA/viewform?embedded=true"
+          }
+        ],
+        "requiredSubmissions": [
+          "CV",
+          "Portfolio",
+          "LinkedIn profile",
+          "Contact details",
+          "Past work, research papers, patents, or publications with links and references"
+        ]
+      }
+    },
+    {
+      "id": "abes_js-ts-developer-1_placement-drive",
+      "jobTitle": "ABES : JavaScript/TypeScript Developer : 1",
+      "candidacyType": "Placement Drive",
+      "department": "Software Development",
+      "location": "New Delhi",
+      "workplaceType": "Onsite",
+      "status": "Open",
+      "experienceLevel": "0-1 Year",
+      "aboutTheRole": "We are seeking a highly skilled JavaScript/TypeScript Developer with deep expertise in Vanilla JavaScript/TypeScript, Node.js, Electron, and React.js to join our development team. The ideal candidate will not only excel at writing efficient and scalable code but will also have a strong sense of UI/UX design, the ability to collaborate with designers, and proficiency in building seamless user experiences. In this role, you will be responsible for designing and implementing user interfaces, developing APIs, handling server communication, and integrating backend services such as Firebase or Supabase.",
+      "responsibilities": {
+        "Frontend Development": [
+          "Build and maintain responsive, dynamic, and high-performance UIs using Vanilla JS, React.js, advanced CSS, and modern design practices.",
+          "Collaborate with designers to translate UI/UX wireframes into interactive, pixel-perfect applications.",
+          "Ensure smooth user experiences with attention to accessibility, responsiveness, and usability."
+        ],
+        "Backend & API Development": [
+          "Develop, maintain, and document RESTful APIs and GraphQL endpoints.",
+          "Handle server-side logic using Node.js with secure and efficient practices.",
+          "Manage data flow between front-end and back-end systems, ensuring reliability and performance."
+        ],
+        "Desktop App Development": [
+          "Create and maintain cross-platform desktop applications using Electron.js.",
+          "Integrate APIs, UI components, and backend services into Electron-based applications."
+        ],
+        "Database & Cloud Integration": [
+          "Implement authentication, data storage, and real-time features using Firebase or Supabase.",
+          "Optimize queries, manage schema design, and ensure data consistency across systems."
+        ],
+        "Collaboration & Workflow": [
+          "Work closely with designers, product managers, and other developers to deliver polished features.",
+          "Participate in code reviews, provide constructive feedback, and maintain best practices in version control.",
+          "Troubleshoot, debug, and optimize applications for performance and scalability."
+        ]
+      },
+      "requirements": [
+        "Proven experience as a JavaScript/TypeScript Developer, Fullstack Developer, or Frontend Engineer.",
+        "In-depth knowledge of Vanilla JS (ES6+), React.js, Node.js, and Electron.js.",
+        "Strong understanding of UI/UX principles and the ability to implement designs with advanced CSS (Flexbox, Grid, animations, transitions).",
+        "Experience in designing and consuming APIs.",
+        "Knowledge of Firebase or Supabase (authentication, real-time database, cloud functions, storage).",
+        "Familiarity with modern development workflows (Git, CI/CD, testing frameworks)."
+      ],
+      "preferredQualifications": [
+        "Bachelor’s degree in Computer Science, Engineering, or related field (or equivalent practical experience).",
+        "Experience with TypeScript in production environments.",
+        "Knowledge of state management libraries (Redux, Zustand, Recoil, or Context API).",
+        "Understanding of security best practices for web and desktop apps.",
+        "Familiarity with performance optimization techniques for large-scale applications.",
+        "Basic understanding of Web Assembly and Emscripten WASM compilation pipeline.",
+        "Knowledge using of third-party libraries like OpenCV.js, Three.js etc."
+      ],
+      "softSkills": [
+        "Strong problem-solving and analytical skills.",
+        "Excellent communication for collaborating with designers and cross-functional teams.",
+        "Attention to detail with a passion for building seamless user experiences.",
+        "Ability to adapt quickly to changing priorities and emerging technologies."
+      ],
+      "compensationAndGrowth": [
+        "Competitive salary based on skills and experience.",
+        "Opportunity to work on cutting-edge web and desktop applications.",
+        "Professional growth into Senior Developer, Fullstack Architect, or Engineering Lead roles."
+      ],
+      "applicationDetails": {
+        "contactEmail": "hr@binaire.app",
+        "timeLimit": {
+          "start": 1798455600000,
+          "unit": "milliseconds",
+          "durationInMinutes": 120
+        },
+        "steps": [
+          {
+            "type": "form",
+            "url": "https://docs.google.com/forms/d/e/1FAIpQLSfCKVHQSvW3Lnr3rmecVrZSOvymtWzLYbP8PTFjgKUtWRrhoA/viewform?embedded=true"
+          },
+          {
+            "type": "form",
+            "url": "https://docs.google.com/forms/d/e/1FAIpQLSe_Q6MdJYGxlCwOoCGNcHk5wLQ39SiYwsSbc6mQhRdxa1DUpw/viewform?embedded=true"
+          }
+        ],
+        "requiredSubmissions": [
+          "CV",
+          "Portfolio",
+          "LinkedIn profile",
+          "Contact details",
+          "Past work, research papers, patents, or publications with links and references"
+        ]
+      }
+    }
+  ]
+}
