@@ -53,7 +53,7 @@
       "applicationDetails": {
         "contactEmail": "hr@binaire.app",
         "timeLimit": {
-          "start": 1798267252000,
+          "start": 1798284153000,
           "unit": "milliseconds",
           "durationInMinutes": 60
         },
@@ -879,7 +879,7 @@
       "applicationDetails": {
         "contactEmail": "hr@binaire.app",
         "timeLimit": {
-          "start": 1798455600000,
+          "start": 1798284153000,
           "unit": "milliseconds",
           "durationInMinutes": 120
         },
