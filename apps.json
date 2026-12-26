@@ -1,0 +1,99 @@
+{
+  "apps": [
+    {
+      "text": "Irix HDR",
+      "type": "software",
+      "description": "Neo HDR Photo Editor, powered by Freznel AI",
+      "logo": "https://binaire.app/api/voyager/apps-api-assets/irix-hdr-icon.png",
+      "websiteLink": "https://www.irixhdr.com/",
+      "version": "1.0.0",
+      "mac": {
+        "url": "https://binaire.app/build/navic/mac/Navic-1.0.0.zip"
+      },
+      "win": {
+        "url": "https://binaire.app/build/navic/win/NavicSetup.zip",
+        "type":"setup"
+      },
+      "platforms": [
+        {
+          "platform": "mac",
+          "system": "desktop",
+          "url": "https://apps.apple.com/in/app/irix-hdr-ai-photo-editor/id6755709079?mt=12",
+          "buttonType": "download"
+        },
+        {
+          "platform": "win",
+          "system": "desktop",
+          "url": "https://apps.microsoft.com/detail/9p6kmk8t6758?hl=en-US&gl=IN",
+          "buttonType": "download"
+        }
+      ]
+    },
+    {
+      "text": "Irix HDR Classic",
+      "type": "software",
+      "description": "Classic HDR Photo Editor, powered by Freznel AI",
+      "logo": "https://binaire.app/api/voyager/apps-api-assets/irix-hdr-classic-icon.png",
+      "websiteLink": "https://www.irixhdr.com/",
+      "platforms": [
+        {
+          "platform": "mac",
+          "system": "desktop",
+          "url": "https://apps.apple.com/in/app/photo-editor-irix-hdr-classic/id1565728221?mt=12",
+          "buttonType": "download"
+        },
+        {
+          "platform": "win",
+          "system": "desktop",
+          "url": "https://apps.microsoft.com/detail/9nsckpjnjktv?hl=en-US&gl=IN",
+          "buttonType": "download"
+        }
+      ]
+    },
+    {
+      "text": "Irix Photo Editor",
+      "type": "software",
+      "description": "Mobile version of Irix HDR",
+      "logo": "https://binaire.app/api/voyager/apps-api-assets/irix-hdr-icon.png",
+      "websiteLink": "https://www.irixhdr.com/",
+      "platforms": [
+        {
+          "platform": "ios",
+          "system": "mobile",
+          "url": "https://apps.apple.com/us/app/irix-photo-editor/id6748301814",
+          "buttonType": "download"
+        }
+      ]
+    },
+    {
+      "text": "JI.VE",
+      "type": "service",
+      "description": "EDM animated and interactive music videos",
+      "logo": "https://binaire.app/api/voyager/apps-api-assets/jive-icon.png",
+      "websiteLink": "https://binaire.app/jive/",
+      "platforms": [
+        {
+          "platform": "youtube",
+          "system": "web",
+          "url": "https://www.youtube.com/@JIVE-music",
+          "buttonType": "visit"
+        }
+      ]
+    },
+    {
+      "text": "2xp-Pinball",
+      "type": "software",
+      "description": "Modern take on the classic game of Pinball!",
+      "logo": "https://binaire.app/api/voyager/apps-api-assets/2xp-icon.png",
+      "websiteLink": "https://www.binaire.app/",
+      "platforms": [
+        {
+          "platform": "win",
+          "system": "desktop",
+          "url": "https://apps.microsoft.com/detail/9nmxfmqs09rs?hl=en-US&gl=IN",
+          "buttonType": "download"
+        }
+      ]
+    }
+  ]
+}
