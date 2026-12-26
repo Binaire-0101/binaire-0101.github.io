@@ -53,7 +53,7 @@
       "applicationDetails": {
         "contactEmail": "hr@binaire.app",
         "timeLimit": {
-          "start": 1798455600000,
+          "start": 1798264500000,
           "unit": "milliseconds",
           "durationInMinutes": 60
         },
@@ -69,7 +69,7 @@
           {
             "type": "pdf",
             "title": "Graphics Designer Assessment",
-            "driveUrl": "https://binaire.app/public-assessments/graphics-designer/graphics_designer_assessment.pdf",
+            "driveUrl": "binaire-0101.github.io/public-assessments/graphics-designer/graphics_designer_assessment.pdf",
             "proctored": true
           }
         ],
