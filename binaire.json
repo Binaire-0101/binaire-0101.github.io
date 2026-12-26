@@ -1,0 +1,108 @@
+{
+    "irix": {
+        "api-version": "3", // this is the global api version
+        "products": [
+            {
+                "name": "hdr",
+                "bundle-id": "com.binaire.irixhdr",
+                "platform": "mas", // mac app store distribution
+                "version": "3.0.5"
+            },
+            {
+                "name": "hdr",
+                "bundle-id": "com.binaire.irixhdr",
+                "platform": "darwin", // standalone mac distribution, not for mac app store
+                "version": "3.0.4" 
+            },
+            {
+                "name": "hdr-classic",
+                "bundle-id": "com.binaire.irixhdrclassic",
+                "platform": "mas", // mac app store distribution
+                "version": "4.1.2"
+            },
+            {
+                "name": "hdr-classic",
+                "bundle-id": "com.binaire.irixhdrclassic",
+                "platform": "darwin", // standalone mac distribution, not for mac app store
+                "version": "4.1.2"
+            },
+            {
+                "name": "hdr",
+                "bundle-id": "Binaire.IrixHDR",
+                "platform": "appx", // appx package for microsoft store
+                "version": "3.0.9"
+            },
+            {
+                "name": "hdr",
+                "bundle-id": "Binaire.IrixHDR",
+                "platform": "win32", // win32 distribution of the app, not for microsoft store
+                "version": "3.0.9"
+            },
+            {
+                "name": "hdr-pro",
+                "bundle-id": "Binaire.IrixHDRPro",
+                "platform": "appx", // appx package for microsoft store
+                "version": "3.0.9"
+            },
+            {
+                "name": "hdr-pro",
+                "bundle-id": "Binaire.IrixHDRPro",
+                "platform": "win32", // win32 distribution of the app, not for microsoft store
+                "version": "3.0.9"
+            },
+            {
+                "name": "hdr-classic",
+                "bundle-id": "Binaire.IrixHDRClassic",
+                "platform": "appx", // appx package for microsoft store
+                "version": "3.0.9"
+            },
+            {
+                "name": "hdr-classic",
+                "bundle-id": "Binaire.IrixHDRClassic",
+                "platform": "win32", // win32 distribution of the app, not for microsoft store
+                "version": "3.0.9"
+            },
+            {
+                "name": "hdr-classic-pro",
+                "bundle-id": "Binaire.IrixHDRClassicPro",
+                "platform": "appx", // appx package for microsoft store
+                "version": "3.0.9"
+            },
+            {
+                "name": "hdr-classic-pro",
+                "bundle-id": "Binaire.IrixHDRClassicPro",
+                "platform": "win32", // win32 distribution of the app, not for microsoft store
+                "version": "3.0.9"
+            },
+            {
+                "name": "hdr",
+                "bundle-id": "com.binaire.irixhdr.ios",
+                "platform": "ios",
+                "version": "3.0.9"
+            },
+            {
+                "name": "hdr",
+                "bundle-id": "com.binaire.irixhdr.ios",
+                "platform": "android",
+                "version": "4.0.9.1"
+            }
+        ]
+    },
+    "2xp-pinball": {
+        "api-version": "1", // this is the global api version
+        "products": [
+            {
+                "name": "2xp-pinball",
+                "bundle-id": "com.binaire.2xp-pinball-windows",
+                "platform": "appx", // microsoft-store
+                "version": "4.0.9.1"
+            },
+            {
+                "name": "2xp-pinball",
+                "bundle-id": "com.binaire.2xp-pinball-windows",
+                "platform": "win32", // win32 distribution of the app, not for microsoft store
+                "version": "4.3.9.1"
+            }
+        ]
+    }
+}
