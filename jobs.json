@@ -595,7 +595,7 @@
         "timeLimit": {
           "start": 1798435800000,
           "unit": "milliseconds",
-          "durationInMinutes": 120
+          "durationInMinutes": 60
         },
         "steps": [
           {
@@ -697,7 +697,7 @@
         "timeLimit": {
           "start": 1798435800000,
           "unit": "milliseconds",
-          "durationInMinutes": 90
+          "durationInMinutes": 60
         },
         "steps": [
           {
@@ -791,7 +791,7 @@
         "timeLimit": {
           "start": 1798435800000,
           "unit": "milliseconds",
-          "durationInMinutes": 90
+          "durationInMinutes": 60
         },
         "steps": [
           
@@ -881,7 +881,7 @@
         "timeLimit": {
           "start": 1798435800000,
           "unit": "milliseconds",
-          "durationInMinutes": 120
+          "durationInMinutes": 60
         },
         "steps": [
           {
